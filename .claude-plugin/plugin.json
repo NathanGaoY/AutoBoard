@@ -1,0 +1,11 @@
+{
+  "name": "autoboard",
+  "description": "Autonomous project design optimizer — iteratively improves project designs via AI board committee scoring, devil's advocate attacks, and blind jury validation. Inspired by Karpathy's autoresearch pattern.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Nathan Gao",
+    "url": "https://github.com/nathangao"
+  },
+  "homepage": "https://github.com/nathangao/AutoBoard",
+  "license": "MIT"
+}

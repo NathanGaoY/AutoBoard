@@ -1,0 +1,14 @@
+# Runtime files (generated per-project, not part of the skill)
+.autoboard/results/
+.autoboard/board/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
